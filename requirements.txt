@@ -1,0 +1,31 @@
+# --- данные и классический ML ---
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+datasets            # загрузка датасетов с Hugging Face
+huggingface_hub
+
+# --- русский NLP ---
+pymorphy3
+pymorphy3-dicts-ru
+natasha==1.6.0      # тянет pymorphy2, slovnet, razdel, navec, yargy
+razdel
+emoji               # эмодзи -> текст (ветка P3)
+
+# --- трансформеры (RuBERT-tiny) ---
+torch
+transformers
+accelerate
+evaluate
+
+# --- утилиты ---
+python-dotenv       # чтение .env с токенами
+ipykernel           # ноутбуки внутри VS Code
+pytest
+
+# --- сервис (вариант B, можно поставить позже) ---
+fastapi
+uvicorn
+streamlit

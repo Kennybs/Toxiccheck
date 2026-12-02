@@ -1,0 +1,6 @@
+pyproject.toml
+src/toxiccheck/__init__.py
+src/toxiccheck.egg-info/PKG-INFO
+src/toxiccheck.egg-info/SOURCES.txt
+src/toxiccheck.egg-info/dependency_links.txt
+src/toxiccheck.egg-info/top_level.txt
